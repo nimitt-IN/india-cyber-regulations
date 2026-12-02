@@ -6,7 +6,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "BitScore Cybertech LLP — bitscore.in",
   "verifiedFrom": "2026-11-16",
-  "count": 37,
+  "count": 39,
   "instruments": [
     {
       "id": "rbi-cyber-2026-commercial",
@@ -473,6 +473,26 @@
       "verifiedOn": "2026-11-16"
     },
     {
+      "id": "sebi-mii-subsidiaries-2026",
+      "name": "Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)",
+      "shortName": "SEBI MII subsidiaries technology governance",
+      "issuer": "SEBI",
+      "instrumentType": "Circular",
+      "ref": "HO/47/17/12(39)2026-MRD-POD4/I/26896/2026",
+      "issued": "2026-12-01",
+      "status": "in-force",
+      "binds": "Stock exchanges, clearing corporations and depositories, through their subsidiaries. The IT framework and CSCRF applicable to the parent MII apply in full to a subsidiary that does work in the MII’s own domain, handles data the MII is supposed to handle, or shares the MII’s infrastructure. Only a subsidiary caught by the shared-infrastructure test alone may seek an exemption from SEBI.",
+      "deadlines": [
+        {
+          "label": "IT framework and CSCRF apply to qualifying MII subsidiaries, with bye-laws and policies amended.",
+          "date": "2027-04-01",
+          "kind": "compliance"
+        }
+      ],
+      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/technology-governance-framework-of-subsidiaries-of-market-infrastructure-institutions-miis-_99682.html",
+      "verifiedOn": "2026-12-02"
+    },
+    {
       "id": "sebi-lodr-2015",
       "name": "Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
       "shortName": "SEBI LODR",
@@ -644,6 +664,26 @@
       ],
       "url": "https://ifsca.gov.in/CommonDirect/ViewFile?id=850da50e42b9c192894a42a7d2a1cd1d&fileName=Circular_DCS_Mandating_IFSCA_NISM_Cyber_Security_Certification_F_20261027_0536.pdf",
       "verifiedOn": "2026-11-16"
+    },
+    {
+      "id": "ifsca-cert-in-advisories-2026",
+      "name": "Adherence to advisories and vulnerability notes issued by the Indian Computer Emergency Response Team (CERT-In)",
+      "shortName": "IFSCA CERT-In Advisories Circular, 2026",
+      "issuer": "IFSCA",
+      "instrumentType": "Circular",
+      "ref": "IFSCA-CSD/MSC/05/2026-DCS",
+      "issued": "2026-11-25",
+      "status": "in-force",
+      "binds": "All regulated entities in the IFSCs, MIIs included. Each must track CERT-In advisories and vulnerability notes, assess each for applicability, apply the countermeasures within its patch-management timelines — critical, high, actively exploited and internet-facing first — and keep records, across its own systems and those run for it by a parent, group entity or third-party provider.",
+      "deadlines": [
+        {
+          "label": "Mechanism to receive, monitor and track CERT-In advisories and vulnerability notes in place — thirty days from the circular.",
+          "date": "2026-12-25",
+          "kind": "compliance"
+        }
+      ],
+      "url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=fc2cfb582037f82d92801abc770f5f9e&fileName=Adherence_to_advisories_and_vulnerability_notes_issued_by_the_Indian_Computer_Emergency_Response_Team__CERT_In__20261125_0641.pdf",
+      "verifiedOn": "2026-12-02"
     },
     {
       "id": "cert-in-2022",

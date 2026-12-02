@@ -1,5 +1,18 @@
 # Changelog
 
+2026-12-02
+==========
+
+NEW  SEBI MII subsidiaries technology governance — Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)
+     HO/47/17/12(39)2026-MRD-POD4/I/26896/2026 · issued 2026-12-01 · in-force
+     Dates: 2027-04-01 (compliance) IT framework and CSCRF apply to qualifying MII subsidiaries, with bye-laws and policies amended.
+     https://www.sebi.gov.in/legal/circulars/dec-2026/technology-governance-framework-of-subsidiaries-of-market-infrastructure-institutions-miis-_99682.html
+
+NEW  IFSCA CERT-In Advisories Circular, 2026 — Adherence to advisories and vulnerability notes issued by the Indian Computer Emergency Response Team (CERT-In)
+     IFSCA-CSD/MSC/05/2026-DCS · issued 2026-11-25 · in-force
+     Dates: 2026-12-25 (compliance) Mechanism to receive, monitor and track CERT-In advisories and vulnerability notes in place — thirty days from the circular.
+     https://ifsca.gov.in/CommonDirect/DownloadFile?id=fc2cfb582037f82d92801abc770f5f9e&fileName=Adherence_to_advisories_and_vulnerability_notes_issued_by_the_Indian_Computer_Emergency_Response_Team__CERT_In__20261125_0641.pdf
+
 2026-11-16
 ==========
 

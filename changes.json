@@ -7,6 +7,29 @@
   "attribution": "BitScore Cybertech LLP — bitscore.in",
   "entries": [
     {
+      "date": "2026-12-02",
+      "added": [
+        {
+          "id": "sebi-mii-subsidiaries-2026",
+          "shortName": "SEBI MII subsidiaries technology governance",
+          "name": "Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)",
+          "ref": "HO/47/17/12(39)2026-MRD-POD4/I/26896/2026",
+          "issued": "2026-12-01",
+          "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/technology-governance-framework-of-subsidiaries-of-market-infrastructure-institutions-miis-_99682.html"
+        },
+        {
+          "id": "ifsca-cert-in-advisories-2026",
+          "shortName": "IFSCA CERT-In Advisories Circular, 2026",
+          "name": "Adherence to advisories and vulnerability notes issued by the Indian Computer Emergency Response Team (CERT-In)",
+          "ref": "IFSCA-CSD/MSC/05/2026-DCS",
+          "issued": "2026-11-25",
+          "url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=fc2cfb582037f82d92801abc770f5f9e&fileName=Adherence_to_advisories_and_vulnerability_notes_issued_by_the_Indian_Computer_Emergency_Response_Team__CERT_In__20261125_0641.pdf"
+        }
+      ],
+      "removed": [],
+      "changed": []
+    },
+    {
       "date": "2026-11-16",
       "added": [],
       "removed": [],
