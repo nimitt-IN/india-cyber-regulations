@@ -7,6 +7,21 @@
   "attribution": "BitScore Cybertech LLP — bitscore.in",
   "entries": [
     {
+      "date": "2026-12-09",
+      "added": [
+        {
+          "id": "sebi-mii-bcp-dr-2026",
+          "shortName": "SEBI MII BCP and DR measures",
+          "name": "Additional measures to strengthen Business Continuity Plan (BCP) and Disaster Recovery (DR) of Market Infrastructure Institutions (MIIs)",
+          "ref": "HO/47/17/12(55)2026-MRD/POD4/I/27007/2026",
+          "issued": "2026-12-03",
+          "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/additional-measures-to-strengthen-business-continuity-plan-bcp-and-disaster-recovery-dr-of-market-infrastructure-institutions-miis-_83903.html"
+        }
+      ],
+      "removed": [],
+      "changed": []
+    },
+    {
       "date": "2026-12-02",
       "added": [
         {

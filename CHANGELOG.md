@@ -1,5 +1,13 @@
 # Changelog
 
+2026-12-09
+==========
+
+NEW  SEBI MII BCP and DR measures — Additional measures to strengthen Business Continuity Plan (BCP) and Disaster Recovery (DR) of Market Infrastructure Institutions (MIIs)
+     HO/47/17/12(55)2026-MRD/POD4/I/27007/2026 · issued 2026-12-03 · in-force
+     Dates: 2027-03-01 (compliance) Intraday DR drills on a non-working day and the trade-data recovery framework in place, with bye-laws, SOPs and the BCP updated. · 2027-06-01 (compliance) Fault-tolerance tests, boundary-condition monitoring, wider stress testing, error logging and configuration-drift checks in place.
+     https://www.sebi.gov.in/legal/circulars/dec-2026/additional-measures-to-strengthen-business-continuity-plan-bcp-and-disaster-recovery-dr-of-market-infrastructure-institutions-miis-_83903.html
+
 2026-12-02
 ==========
 
