@@ -129,7 +129,7 @@
       "ref": "RBI/DOR/2025-26/171",
       "issued": "2025-11-28",
       "status": "in-force",
-      "binds": "Scheduled commercial banks — banking companies other than Small Finance Banks, Local Area Banks, Payments Banks and Regional Rural Banks — with the corresponding new banks and SBI. Immediate effect, with existing IT outsourcing agreements to comply by 10 April 2026. Repeals the 2023 Master Direction on Outsourcing of IT Services for the banks covered.",
+      "binds": "Scheduled commercial banks (banking companies other than Small Finance Banks, Local Area Banks, Payments Banks and Regional Rural Banks), with the corresponding new banks and SBI. Immediate effect, with existing IT outsourcing agreements to comply by 10 April 2026. Repeals the 2023 Master Direction on Outsourcing of IT Services for the banks covered.",
       "deadlines": [
         {
           "label": "Existing IT outsourcing agreements to comply.",
@@ -209,7 +209,7 @@
       "ref": "RBI/DOR/2025-26/245",
       "issued": "2025-11-28",
       "status": "in-force",
-      "binds": "Local Area Banks, for material outsourcing of IT services only — the instrument has no financial-services chapter. Immediate effect, with existing IT outsourcing agreements to comply at renewal or by 10 April 2026, whichever is earlier.",
+      "binds": "Local Area Banks, for material outsourcing of IT services only: the instrument has no financial-services chapter. Immediate effect, with existing IT outsourcing agreements to comply at renewal or by 10 April 2026, whichever is earlier.",
       "deadlines": [
         {
           "label": "Existing IT outsourcing agreements to comply, at renewal or by this date, whichever is earlier.",
@@ -249,7 +249,7 @@
       "ref": "RBI/DOR/2025-26/318",
       "issued": "2025-11-28",
       "status": "in-force",
-      "binds": "Rural Co-operative Banks — State and Central Co-operative Banks as defined in the NABARD Act, 1981 — for outsourcing of financial services only. No IT outsourcing chapter and no transition proviso: in force with immediate effect.",
+      "binds": "Rural Co-operative Banks (State and Central Co-operative Banks as defined in the NABARD Act, 1981), for outsourcing of financial services only. No IT outsourcing chapter and no transition proviso: in force with immediate effect.",
       "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12986",
       "verifiedOn": "2026-11-16"
     },
@@ -302,7 +302,7 @@
       "ref": "RBI/DPSS/2026-27/475",
       "issued": "2026-11-05",
       "status": "in-force",
-      "binds": "Every authorised non-bank payment system operator. Large PSOs — CCIL, NPCI, NPCI Bharat BillPay, card networks, non-bank ATM networks, White Label ATM Operators, large PPI issuers, TReDS operators, Bharat Bill Payment Operating Units and payment aggregators — and medium PSOs — inbound cross-border Money Transfer Service Scheme operators and medium PPI issuers — from the day of issue. Small PPI issuers and Instant Money Transfer Operators from 1 April 2028.",
+      "binds": "Every authorised non-bank payment system operator. Large PSOs (CCIL, NPCI, NPCI Bharat BillPay, card networks, non-bank ATM networks, White Label ATM Operators, large PPI issuers, TReDS operators, Bharat Bill Payment Operating Units and payment aggregators) and medium PSOs (inbound cross-border Money Transfer Service Scheme operators and medium PPI issuers) from the day of issue. Small PPI issuers and Instant Money Transfer Operators from 1 April 2028.",
       "deadlines": [
         {
           "label": "In force for small non-bank PSOs: small PPI issuers and Instant Money Transfer Operators.",
@@ -427,7 +427,7 @@
     {
       "id": "sebi-incident-portal-fire-2026",
       "name": "Alignment of SEBI's Cyber Incident Reporting Portal with FIRE format",
-      "shortName": "SEBI incident portal — FIRE format",
+      "shortName": "SEBI incident portal: FIRE format",
       "issuer": "SEBI",
       "instrumentType": "Circular",
       "ref": "HO/(449)2026-ITD-5_DIV1/I/19448/2026",
@@ -446,7 +446,7 @@
       "ref": "HO/47/18/11(1)2026-MRD-TPD1/I/19509/2026",
       "issued": "2026-08-24",
       "status": "in-force",
-      "binds": "Market Infrastructure Institutions — stock exchanges, clearing corporations and depositories — with AMC Repo Clearing Ltd carved out by name. Half-yearly computation within 60 days of each half-year end, reported to the Standing Committee on Technology and the Governing Board.",
+      "binds": "Market Infrastructure Institutions (stock exchanges, clearing corporations and depositories), with AMC Repo Clearing Ltd carved out by name. Half-yearly computation within 60 days of each half-year end, reported to the Standing Committee on Technology and the Governing Board.",
       "deadlines": [
         {
           "label": "Industry Standards Forum finalises sub-parameters and measurement criteria.",
@@ -558,7 +558,7 @@
       "ref": "PFRDA/2024/14/ICS/01",
       "issued": "2024-08-01",
       "status": "in-force",
-      "binds": "Every intermediary and regulated entity under the PFRDA Act, 2013, in two categories. Category I — CRAs and pension funds — takes the whole instrument. Category II — Points of Presence including APY service providers, the trustee bank, custodians and non-individual retirement advisers — may rely on its principal regulator’s equivalent, but still reports incidents to CERT-In and PFRDA within six hours.",
+      "binds": "Every intermediary and regulated entity under the PFRDA Act, 2013, in two categories. Category I (CRAs and pension funds) takes the whole instrument. Category II (Points of Presence including APY service providers, the trustee bank, custodians and non-individual retirement advisers) may rely on its principal regulator’s equivalent, but still reports incidents to CERT-In and PFRDA within six hours.",
       "url": "https://www.pfrda.org.in/documents/33652/198544/18+PFRDA202414ICS01.pdf",
       "verifiedOn": "2026-11-16"
     },
@@ -571,7 +571,7 @@
       "ref": "PFRDA/2025/05/ICS/01",
       "issued": "2025-09-04",
       "status": "in-force",
-      "binds": "All PFRDA intermediaries and regulated entities, alongside the 2024 Guidelines. Four categories — Critical, High, Medium and Low — and one firm rule: an incident that disrupts normal operations or service delivery must be classified High or Critical.",
+      "binds": "All PFRDA intermediaries and regulated entities, alongside the 2024 Guidelines. Four categories (Critical, High, Medium and Low) and one firm rule: an incident that disrupts normal operations or service delivery must be classified High or Critical.",
       "url": "https://www.pfrda.org.in/documents/33652/311487/Cybersecurity+Circular+-+04092025.pdf",
       "verifiedOn": "2026-11-16"
     },
@@ -584,7 +584,7 @@
       "ref": "IFSCA-CSD0MSC/13/2025-DCS",
       "issued": "2025-03-10",
       "status": "in-force",
-      "binds": "Any entity licensed, recognised, registered or authorised by IFSCA — the GIFT City IFSC. In force 1 April 2025. Applied on a principle of proportionality, with express exemptions that the March 2026 amendment restructured into two tiers: branches, group-only Global In-House Centres and REs with fewer than ten employees at para 21, and foreign universities, newly incorporated standalone REs with no parent, and Credit Rating Agencies at the new para 23. Both tiers are conditional and lapse on 10 March 2028 unless extended.",
+      "binds": "Any entity licensed, recognised, registered or authorised by IFSCA, the GIFT City IFSC. In force 1 April 2025. Applied on a principle of proportionality, with express exemptions that the March 2026 amendment restructured into two tiers: branches, group-only Global In-House Centres and REs with fewer than ten employees at para 21, and foreign universities, newly incorporated standalone REs with no parent, and Credit Rating Agencies at the new para 23. Both tiers are conditional and lapse on 10 March 2028 unless extended.",
       "deadlines": [
         {
           "label": "In force.",
@@ -654,7 +654,7 @@
       "ref": "IFSCA-CSD/MSC/3/2026-DCS",
       "issued": "2026-06-04",
       "status": "in-force",
-      "binds": "All regulated entities in the IFSCs, read alongside the 2025 Guidelines and, for an MII, the 2026 MII Guidelines — it expressly dilutes neither. Titled an advisory, but seven of the eleven Annexure A items are drafted with “shall”: SBOM coverage, an API inventory with rate-limiting, frontier AI as a named board-level risk scenario, and critical-service-provider assurance among them.",
+      "binds": "All regulated entities in the IFSCs, read alongside the 2025 Guidelines and, for an MII, the 2026 MII Guidelines: it expressly dilutes neither. Titled an advisory, but seven of the eleven Annexure A items are drafted with “shall”: SBOM coverage, an API inventory with rate-limiting, frontier AI as a named board-level risk scenario, and critical-service-provider assurance among them.",
       "deadlines": [
         {
           "label": "In force with immediate effect.",
@@ -674,7 +674,7 @@
       "ref": "IFSCA-CSD/MSC/4/2026-DCS",
       "issued": "2026-10-27",
       "status": "in-force",
-      "binds": "All regulated entities in the IFSCs, with no exemption carved out, through named roles. The Designated Officer — at an MII, the CISO — must hold both the Basic and the Advanced NISM-IFSCA cyber security certifications; the Compliance Officer and staff running IT operations or information security, or holding privileged access to critical systems, must hold the Basic. Six months from the examination going live or from appointment, whichever is later.",
+      "binds": "All regulated entities in the IFSCs, with no exemption carved out, through named roles. The Designated Officer (at an MII, the CISO) must hold both the Basic and the Advanced NISM-IFSCA cyber security certifications; the Compliance Officer and staff running IT operations or information security, or holding privileged access to critical systems, must hold the Basic. Six months from the examination going live or from appointment, whichever is later.",
       "deadlines": [
         {
           "label": "Basic certification (NISM-IFSCA-02A) for those in post: six months from the examination going live on 18 November 2026.",
@@ -699,7 +699,7 @@
       "ref": "IFSCA-CSD/MSC/05/2026-DCS",
       "issued": "2026-11-25",
       "status": "in-force",
-      "binds": "All regulated entities in the IFSCs, MIIs included. Each must track CERT-In advisories and vulnerability notes, assess each for applicability, apply the countermeasures within its patch-management timelines — critical, high, actively exploited and internet-facing first — and keep records, across its own systems and those run for it by a parent, group entity or third-party provider.",
+      "binds": "All regulated entities in the IFSCs, MIIs included. Each must track CERT-In advisories and vulnerability notes, assess each for applicability, apply the countermeasures within its patch-management timelines (critical, high, actively exploited and internet-facing first) and keep records, across its own systems and those run for it by a parent, group entity or third-party provider.",
       "deadlines": [
         {
           "label": "Mechanism to receive, monitor and track CERT-In advisories and vulnerability notes in place — thirty days from the circular.",

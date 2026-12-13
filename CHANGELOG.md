@@ -1,5 +1,44 @@
 # Changelog
 
+2026-12-13
+==========
+
+editorial  RBI outsourcing Directions, 2025
+     (also binds — not notified)
+
+editorial  RBI LAB outsourcing Directions, 2025
+     (also binds — not notified)
+
+editorial  RBI RCB outsourcing Directions, 2025
+     (also binds — not notified)
+
+editorial  RBI non-bank PSO cyber Master Directions, 2026
+     (also binds — not notified)
+
+editorial  SEBI incident portal: FIRE format
+     (also shortName — not notified)
+
+editorial  SEBI IT Resilience Index
+     (also binds — not notified)
+
+editorial  PFRDA Cyber Security Guidelines, 2024
+     (also binds — not notified)
+
+editorial  PFRDA Incident Classification Guidelines, 2025
+     (also binds — not notified)
+
+editorial  IFSCA Cyber Security Guidelines, 2025
+     (also binds — not notified)
+
+editorial  IFSCA Frontier AI Cyber Advisory, 2026
+     (also binds — not notified)
+
+editorial  IFSCA Cyber Security Certification Circular, 2026
+     (also binds — not notified)
+
+editorial  IFSCA CERT-In Advisories Circular, 2026
+     (also binds — not notified)
+
 2026-12-09
 ==========
 
