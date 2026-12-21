@@ -1,5 +1,11 @@
 # Changelog
 
+2026-12-21
+==========
+
+editorial  SEBI LODR
+     (also verifiedOn — not notified)
+
 2026-12-13
 ==========
 
