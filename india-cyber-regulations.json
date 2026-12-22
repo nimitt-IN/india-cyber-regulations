@@ -699,7 +699,7 @@
       "ref": "IFSCA-CSD/MSC/05/2026-DCS",
       "issued": "2026-11-25",
       "status": "in-force",
-      "binds": "All regulated entities in the IFSCs, MIIs included. Each must track CERT-In advisories and vulnerability notes, assess each for applicability, apply the countermeasures within its patch-management timelines (critical, high, actively exploited and internet-facing first) and keep records, across its own systems and those run for it by a parent, group entity or third-party provider.",
+      "binds": "All regulated entities in the IFSCs, MIIs included. Each must track CERT-In advisories and vulnerability notes, assess each for applicability, apply the countermeasures within its patch-management timelines (critical, high, actively exploited and Internet-facing first) and keep records, across its own systems and those run for it by a parent, group entity or third-party provider.",
       "deadlines": [
         {
           "label": "Mechanism to receive, monitor and track CERT-In advisories and vulnerability notes in place — thirty days from the circular.",
