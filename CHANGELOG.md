@@ -3,6 +3,18 @@
 2026-12-22
 ==========
 
+editorial  SEBI LODR
+     (also binds — not notified)
+
+editorial  IFSCA Cyber Security Guidelines Amendment, 2026
+     (also binds — not notified)
+
+editorial  IFSCA Cyber Security Certification Circular, 2026
+     (also binds — not notified)
+
+2026-12-22
+==========
+
 editorial  IFSCA CERT-In Advisories Circular, 2026
      (also binds — not notified)
 

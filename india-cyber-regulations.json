@@ -525,7 +525,7 @@
       "instrumentType": "Regulations",
       "issued": "2015-09-02",
       "status": "in-force",
-      "binds": "Every listed entity, in any sector. Reg. 30(6) sets the disclosure clocks for material events; Reg. 27(2)(ba) requires cyber incidents in the quarterly corporate governance report; Reg. 21(4) requires the Risk Management Committee to cover cyber security.",
+      "binds": "Every listed entity, in any sector. Reg. 30(6) sets the disclosure clocks for material events; Reg. 27(2)(ba) requires cyber incidents in the quarterly corporate governance report; Reg. 21(4) requires the Risk Management Committee to cover cybersecurity.",
       "url": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792664915776.pdf",
       "verifiedOn": "2026-12-21"
     },
@@ -609,7 +609,7 @@
       "ref": "IFSCA-CSD0MSC/1/2026-DCS",
       "issued": "2026-03-10",
       "status": "in-force",
-      "binds": "All regulated entities in the IFSCs. Amends the 2025 Guidelines rather than standing alone: it substitutes the para 21 exemption list, inserts a second exemption tier at para 23 covering foreign universities, newly incorporated standalone REs and Credit Rating Agencies, and adds an annual cyber security audit report to the para 21 conditions. In effect immediately on issue.",
+      "binds": "All regulated entities in the IFSCs. Amends the 2025 Guidelines rather than standing alone: it substitutes the para 21 exemption list, inserts a second exemption tier at para 23 covering foreign universities, newly incorporated standalone REs and Credit Rating Agencies, and adds an annual cybersecurity audit report to the para 21 conditions. In effect immediately on issue.",
       "deadlines": [
         {
           "label": "In effect immediately on issue.",
@@ -674,7 +674,7 @@
       "ref": "IFSCA-CSD/MSC/4/2026-DCS",
       "issued": "2026-10-27",
       "status": "in-force",
-      "binds": "All regulated entities in the IFSCs, with no exemption carved out, through named roles. The Designated Officer (at an MII, the CISO) must hold both the Basic and the Advanced NISM-IFSCA cyber security certifications; the Compliance Officer and staff running IT operations or information security, or holding privileged access to critical systems, must hold the Basic. Six months from the examination going live or from appointment, whichever is later.",
+      "binds": "All regulated entities in the IFSCs, with no exemption carved out, through named roles. The Designated Officer (at an MII, the CISO) must hold both the Basic and the Advanced NISM-IFSCA cybersecurity certifications; the Compliance Officer and staff running IT operations or information security, or holding privileged access to critical systems, must hold the Basic. Six months from the examination going live or from appointment, whichever is later.",
       "deadlines": [
         {
           "label": "Basic certification (NISM-IFSCA-02A) for those in post: six months from the examination going live on 18 November 2026.",
