@@ -1,5 +1,13 @@
 # Changelog
 
+2026-12-23
+==========
+
+CHANGED  SEBI LODR
+     Dates it sets
+       was: none
+       now: 2015-12-01 (in-force) In force on the ninetieth day after publication (regulations 23(4) and 31A from notification).
+
 2026-12-22
 ==========
 
