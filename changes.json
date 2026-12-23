@@ -7,25 +7,6 @@
   "attribution": "BitScore Cybertech LLP — bitscore.in",
   "entries": [
     {
-      "date": "2026-12-23",
-      "added": [],
-      "removed": [],
-      "changed": [
-        {
-          "id": "sebi-lodr-2015",
-          "shortName": "SEBI LODR",
-          "fields": [
-            {
-              "field": "deadlines",
-              "label": "Dates it sets",
-              "from": "none",
-              "to": "2015-12-01 (in-force) In force on the ninetieth day after publication (regulations 23(4) and 31A from notification)."
-            }
-          ]
-        }
-      ]
-    },
-    {
       "date": "2026-12-09",
       "added": [
         {
