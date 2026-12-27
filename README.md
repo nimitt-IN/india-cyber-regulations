@@ -3,7 +3,7 @@
 Every cybersecurity and data-protection instrument binding Indian regulated entities, with
 its reference number, issue date, status and the dates it sets.
 
-**40 instruments** across the RBI, SEBI, IRDAI, PFRDA, IFSCA, CERT-In and MeitY.
+**43 instruments** across the RBI, SEBI, IRDAI, PFRDA, IFSCA, CERT-In and MeitY.
 Oldest verification in the current set: **2026-11-16**.
 
 ## Files

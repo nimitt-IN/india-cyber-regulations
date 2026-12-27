@@ -6,7 +6,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "BitScore Cybertech LLP — bitscore.in",
   "verifiedFrom": "2026-11-16",
-  "count": 40,
+  "count": 43,
   "instruments": [
     {
       "id": "rbi-cyber-2026-commercial",
@@ -312,6 +312,45 @@
       ],
       "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13751",
       "verifiedOn": "2026-11-16"
+    },
+    {
+      "id": "rbi-payment-governance-2026",
+      "name": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026",
+      "shortName": "RBI payment systems operational governance Directions, 2026",
+      "issuer": "RBI",
+      "instrumentType": "Directions",
+      "ref": "RBI/DPSS/2026-27/483",
+      "issued": "2026-12-24",
+      "status": "in-force",
+      "binds": "Payment system providers and system participants. The outsourcing framework and the prior approval for a change of control bind non-bank payment system operators; storage of payment data in India binds every system provider.",
+      "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13806",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "id": "rbi-payment-customer-protection-2026",
+      "name": "Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026",
+      "shortName": "RBI digital payments customer protection Directions, 2026",
+      "issuer": "RBI",
+      "instrumentType": "Directions",
+      "ref": "RBI/DPSS/2026-27/484",
+      "issued": "2026-12-24",
+      "status": "in-force",
+      "binds": "Payment system providers and system participants, banks and non-banks.",
+      "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13807",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "id": "rbi-payment-miscellaneous-2026",
+      "name": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026",
+      "shortName": "RBI payment systems miscellaneous Directions, 2026",
+      "issuer": "RBI",
+      "instrumentType": "Directions",
+      "ref": "RBI/DPSS/2026-27/485",
+      "issued": "2026-12-24",
+      "status": "in-force",
+      "binds": "Payment system providers and system participants. Single paragraphs are narrower: due diligence of Aadhaar payment touchpoint operators, for example, binds the acquiring bank.",
+      "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13808",
+      "verifiedOn": "2026-12-27"
     },
     {
       "id": "sebi-cscrf",

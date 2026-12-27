@@ -1,5 +1,20 @@
 # Changelog
 
+2026-12-27
+==========
+
+NEW  RBI payment systems operational governance Directions, 2026 — Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026
+     RBI/DPSS/2026-27/483 · issued 2026-12-24 · in-force
+     https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13806
+
+NEW  RBI digital payments customer protection Directions, 2026 — Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026
+     RBI/DPSS/2026-27/484 · issued 2026-12-24 · in-force
+     https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13807
+
+NEW  RBI payment systems miscellaneous Directions, 2026 — Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026
+     RBI/DPSS/2026-27/485 · issued 2026-12-24 · in-force
+     https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13808
+
 2026-12-23
 ==========
 

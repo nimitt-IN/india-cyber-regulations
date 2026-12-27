@@ -7,6 +7,37 @@
   "attribution": "BitScore Cybertech LLP — bitscore.in",
   "entries": [
     {
+      "date": "2026-12-27",
+      "added": [
+        {
+          "id": "rbi-payment-governance-2026",
+          "shortName": "RBI payment systems operational governance Directions, 2026",
+          "name": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026",
+          "ref": "RBI/DPSS/2026-27/483",
+          "issued": "2026-12-24",
+          "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13806"
+        },
+        {
+          "id": "rbi-payment-customer-protection-2026",
+          "shortName": "RBI digital payments customer protection Directions, 2026",
+          "name": "Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026",
+          "ref": "RBI/DPSS/2026-27/484",
+          "issued": "2026-12-24",
+          "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13807"
+        },
+        {
+          "id": "rbi-payment-miscellaneous-2026",
+          "shortName": "RBI payment systems miscellaneous Directions, 2026",
+          "name": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026",
+          "ref": "RBI/DPSS/2026-27/485",
+          "issued": "2026-12-24",
+          "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13808"
+        }
+      ],
+      "removed": [],
+      "changed": []
+    },
+    {
       "date": "2026-12-23",
       "added": [],
       "removed": [],
