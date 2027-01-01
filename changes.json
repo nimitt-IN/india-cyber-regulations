@@ -7,6 +7,253 @@
   "attribution": "BitScore Cybertech LLP — bitscore.in",
   "entries": [
     {
+      "date": "2027-01-01",
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "id": "rbi-cyber-2026-commercial",
+          "shortName": "Commercial Banks",
+          "fields": [
+            {
+              "field": "url",
+              "label": "Source link",
+              "from": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13643",
+              "to": "https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13643"
+            }
+          ]
+        },
+        {
+          "id": "rbi-cyber-2026-sfb",
+          "shortName": "Small Finance Banks",
+          "fields": [
+            {
+              "field": "url",
+              "label": "Source link",
+              "from": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13634",
+              "to": "https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13634"
+            }
+          ]
+        },
+        {
+          "id": "rbi-cyber-2026-pb",
+          "shortName": "Payments Banks",
+          "fields": [
+            {
+              "field": "url",
+              "label": "Source link",
+              "from": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13625",
+              "to": "https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13625"
+            }
+          ]
+        },
+        {
+          "id": "rbi-cyber-2026-ucb",
+          "shortName": "Urban Co-operative Banks",
+          "fields": [
+            {
+              "field": "url",
+              "label": "Source link",
+              "from": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13616",
+              "to": "https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13616"
+            }
+          ]
+        },
+        {
+          "id": "rbi-cyber-2026-aifi",
+          "shortName": "All India Financial Institutions",
+          "fields": [
+            {
+              "field": "url",
+              "label": "Source link",
+              "from": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13597",
+              "to": "https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13597"
+            }
+          ]
+        },
+        {
+          "id": "rbi-cyber-2026-nbfc",
+          "shortName": "Non-Banking Financial Companies",
+          "fields": [
+            {
+              "field": "url",
+              "label": "Source link",
+              "from": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13592",
+              "to": "https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13592"
+            }
+          ]
+        },
+        {
+          "id": "rbi-cyber-2026-cic",
+          "shortName": "Credit Information Companies",
+          "fields": [
+            {
+              "field": "url",
+              "label": "Source link",
+              "from": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13583",
+              "to": "https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13583"
+            }
+          ]
+        },
+        {
+          "id": "rbi-outsourcing-2025",
+          "shortName": "RBI outsourcing Directions, 2025",
+          "fields": [
+            {
+              "field": "url",
+              "label": "Source link",
+              "from": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13139",
+              "to": "https://web.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13139"
+            }
+          ]
+        },
+        {
+          "id": "rbi-outsourcing-nbfc-2025",
+          "shortName": "RBI NBFC outsourcing Directions, 2025",
+          "fields": [
+            {
+              "field": "url",
+              "label": "Source link",
+              "from": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12941",
+              "to": "https://web.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12941"
+            }
+          ]
+        },
+        {
+          "id": "rbi-outsourcing-sfb-2025",
+          "shortName": "RBI SFB outsourcing Directions, 2025",
+          "fields": [
+            {
+              "field": "url",
+              "label": "Source link",
+              "from": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13107",
+              "to": "https://web.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13107"
+            }
+          ]
+        },
+        {
+          "id": "rbi-outsourcing-pb-2025",
+          "shortName": "RBI Payments Bank outsourcing Directions, 2025",
+          "fields": [
+            {
+              "field": "url",
+              "label": "Source link",
+              "from": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13088",
+              "to": "https://web.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13088"
+            }
+          ]
+        },
+        {
+          "id": "rbi-outsourcing-lab-2025",
+          "shortName": "RBI LAB outsourcing Directions, 2025",
+          "fields": [
+            {
+              "field": "url",
+              "label": "Source link",
+              "from": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13062",
+              "to": "https://web.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13062"
+            }
+          ]
+        },
+        {
+          "id": "rbi-outsourcing-ucb-2025",
+          "shortName": "RBI UCB outsourcing Directions, 2025",
+          "fields": [
+            {
+              "field": "url",
+              "label": "Source link",
+              "from": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13012",
+              "to": "https://web.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13012"
+            }
+          ]
+        },
+        {
+          "id": "rbi-outsourcing-rcb-2025",
+          "shortName": "RBI RCB outsourcing Directions, 2025",
+          "fields": [
+            {
+              "field": "url",
+              "label": "Source link",
+              "from": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12986",
+              "to": "https://web.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12986"
+            }
+          ]
+        },
+        {
+          "id": "rbi-outsourcing-aifi-2025",
+          "shortName": "RBI AIFI outsourcing Directions, 2025",
+          "fields": [
+            {
+              "field": "url",
+              "label": "Source link",
+              "from": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12967",
+              "to": "https://web.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12967"
+            }
+          ]
+        },
+        {
+          "id": "rbi-outsourcing-cic-2025",
+          "shortName": "RBI Credit Information Company outsourcing Directions, 2025",
+          "fields": [
+            {
+              "field": "url",
+              "label": "Source link",
+              "from": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12925",
+              "to": "https://web.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12925"
+            }
+          ]
+        },
+        {
+          "id": "rbi-pso-cyber-2026",
+          "shortName": "RBI non-bank PSO cyber Master Directions, 2026",
+          "fields": [
+            {
+              "field": "url",
+              "label": "Source link",
+              "from": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13751",
+              "to": "https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13751"
+            }
+          ]
+        },
+        {
+          "id": "rbi-payment-governance-2026",
+          "shortName": "RBI payment systems operational governance Directions, 2026",
+          "fields": [
+            {
+              "field": "url",
+              "label": "Source link",
+              "from": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13806",
+              "to": "https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13806"
+            }
+          ]
+        },
+        {
+          "id": "rbi-payment-customer-protection-2026",
+          "shortName": "RBI digital payments customer protection Directions, 2026",
+          "fields": [
+            {
+              "field": "url",
+              "label": "Source link",
+              "from": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13807",
+              "to": "https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13807"
+            }
+          ]
+        },
+        {
+          "id": "rbi-payment-miscellaneous-2026",
+          "shortName": "RBI payment systems miscellaneous Directions, 2026",
+          "fields": [
+            {
+              "field": "url",
+              "label": "Source link",
+              "from": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13808",
+              "to": "https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13808"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "added": [
         {

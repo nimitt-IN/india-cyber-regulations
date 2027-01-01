@@ -25,7 +25,7 @@
           "kind": "in-force"
         }
       ],
-      "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13643",
+      "url": "https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13643",
       "verifiedOn": "2026-11-16"
     },
     {
@@ -45,7 +45,7 @@
           "kind": "in-force"
         }
       ],
-      "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13634",
+      "url": "https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13634",
       "verifiedOn": "2026-11-16"
     },
     {
@@ -65,7 +65,7 @@
           "kind": "in-force"
         }
       ],
-      "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13625",
+      "url": "https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13625",
       "verifiedOn": "2026-11-16"
     },
     {
@@ -78,7 +78,7 @@
       "issued": "2026-07-31",
       "status": "in-force",
       "binds": "Primary Co-operative Banks under section 5(ccv) read with section 56 of the Banking Regulation Act, 1949, graded into Levels I to IV by the digital services they offer.",
-      "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13616",
+      "url": "https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13616",
       "verifiedOn": "2026-11-16"
     },
     {
@@ -91,7 +91,7 @@
       "issued": "2026-07-31",
       "status": "in-force",
       "binds": "EXIM Bank, NABARD, SIDBI, NHB and NaBFID.",
-      "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13597",
+      "url": "https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13597",
       "verifiedOn": "2026-11-16"
     },
     {
@@ -104,7 +104,7 @@
       "issued": "2026-07-31",
       "status": "in-force",
       "binds": "All NBFCs registered under the RBI Act, 1934, the Factoring Regulation Act, 2011 or the National Housing Bank Act, 1987. Three obligation chapters, drafted as alternatives rather than as a ladder: Chapter III for Base Layer NBFCs below ₹500 crore of assets and for Core Investment Companies, Chapter IV for Base Layer NBFCs at ₹500 crore and above, and Chapter V for Middle Layer and above, excluding Core Investment Companies.",
-      "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13592",
+      "url": "https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13592",
       "verifiedOn": "2026-11-16"
     },
     {
@@ -117,7 +117,7 @@
       "issued": "2026-07-31",
       "status": "in-force",
       "binds": "Credit Information Companies as defined under clause (e) of section 2 of the Credit Information Companies (Regulation) Act, 2005.",
-      "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13583",
+      "url": "https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13583",
       "verifiedOn": "2026-11-16"
     },
     {
@@ -137,7 +137,7 @@
           "kind": "transition-end"
         }
       ],
-      "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13139",
+      "url": "https://web.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13139",
       "verifiedOn": "2026-11-16"
     },
     {
@@ -157,7 +157,7 @@
           "kind": "transition-end"
         }
       ],
-      "url": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12941",
+      "url": "https://web.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12941",
       "verifiedOn": "2026-11-16"
     },
     {
@@ -177,7 +177,7 @@
           "kind": "transition-end"
         }
       ],
-      "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13107",
+      "url": "https://web.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13107",
       "verifiedOn": "2026-11-16"
     },
     {
@@ -197,7 +197,7 @@
           "kind": "transition-end"
         }
       ],
-      "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13088",
+      "url": "https://web.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13088",
       "verifiedOn": "2026-11-16"
     },
     {
@@ -217,7 +217,7 @@
           "kind": "transition-end"
         }
       ],
-      "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13062",
+      "url": "https://web.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13062",
       "verifiedOn": "2026-11-16"
     },
     {
@@ -237,7 +237,7 @@
           "kind": "transition-end"
         }
       ],
-      "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13012",
+      "url": "https://web.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13012",
       "verifiedOn": "2026-11-16"
     },
     {
@@ -250,7 +250,7 @@
       "issued": "2025-11-28",
       "status": "in-force",
       "binds": "Rural Co-operative Banks (State and Central Co-operative Banks as defined in the NABARD Act, 1981), for outsourcing of financial services only. No IT outsourcing chapter and no transition proviso: in force with immediate effect.",
-      "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12986",
+      "url": "https://web.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12986",
       "verifiedOn": "2026-11-16"
     },
     {
@@ -270,7 +270,7 @@
           "kind": "transition-end"
         }
       ],
-      "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12967",
+      "url": "https://web.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12967",
       "verifiedOn": "2026-11-16"
     },
     {
@@ -290,7 +290,7 @@
           "kind": "transition-end"
         }
       ],
-      "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12925",
+      "url": "https://web.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12925",
       "verifiedOn": "2026-11-16"
     },
     {
@@ -310,7 +310,7 @@
           "kind": "in-force"
         }
       ],
-      "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13751",
+      "url": "https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13751",
       "verifiedOn": "2026-11-16"
     },
     {
@@ -323,7 +323,7 @@
       "issued": "2026-12-24",
       "status": "in-force",
       "binds": "Payment system providers and system participants. The outsourcing framework and the prior approval for a change of control bind non-bank payment system operators; storage of payment data in India binds every system provider.",
-      "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13806",
+      "url": "https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13806",
       "verifiedOn": "2026-12-27"
     },
     {
@@ -336,7 +336,7 @@
       "issued": "2026-12-24",
       "status": "in-force",
       "binds": "Payment system providers and system participants, banks and non-banks.",
-      "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13807",
+      "url": "https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13807",
       "verifiedOn": "2026-12-27"
     },
     {
@@ -349,7 +349,7 @@
       "issued": "2026-12-24",
       "status": "in-force",
       "binds": "Payment system providers and system participants. Single paragraphs are narrower: due diligence of Aadhaar payment touchpoint operators, for example, binds the acquiring bank.",
-      "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13808",
+      "url": "https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13808",
       "verifiedOn": "2026-12-27"
     },
     {

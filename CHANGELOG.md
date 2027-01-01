@@ -1,5 +1,108 @@
 # Changelog
 
+2027-01-01
+==========
+
+CHANGED  Commercial Banks
+     Source link
+       was: https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13643
+       now: https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13643
+
+CHANGED  Small Finance Banks
+     Source link
+       was: https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13634
+       now: https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13634
+
+CHANGED  Payments Banks
+     Source link
+       was: https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13625
+       now: https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13625
+
+CHANGED  Urban Co-operative Banks
+     Source link
+       was: https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13616
+       now: https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13616
+
+CHANGED  All India Financial Institutions
+     Source link
+       was: https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13597
+       now: https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13597
+
+CHANGED  Non-Banking Financial Companies
+     Source link
+       was: https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13592
+       now: https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13592
+
+CHANGED  Credit Information Companies
+     Source link
+       was: https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13583
+       now: https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13583
+
+CHANGED  RBI outsourcing Directions, 2025
+     Source link
+       was: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13139
+       now: https://web.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13139
+
+CHANGED  RBI NBFC outsourcing Directions, 2025
+     Source link
+       was: https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12941
+       now: https://web.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12941
+
+CHANGED  RBI SFB outsourcing Directions, 2025
+     Source link
+       was: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13107
+       now: https://web.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13107
+
+CHANGED  RBI Payments Bank outsourcing Directions, 2025
+     Source link
+       was: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13088
+       now: https://web.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13088
+
+CHANGED  RBI LAB outsourcing Directions, 2025
+     Source link
+       was: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13062
+       now: https://web.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13062
+
+CHANGED  RBI UCB outsourcing Directions, 2025
+     Source link
+       was: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13012
+       now: https://web.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13012
+
+CHANGED  RBI RCB outsourcing Directions, 2025
+     Source link
+       was: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12986
+       now: https://web.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12986
+
+CHANGED  RBI AIFI outsourcing Directions, 2025
+     Source link
+       was: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12967
+       now: https://web.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12967
+
+CHANGED  RBI Credit Information Company outsourcing Directions, 2025
+     Source link
+       was: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12925
+       now: https://web.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12925
+
+CHANGED  RBI non-bank PSO cyber Master Directions, 2026
+     Source link
+       was: https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13751
+       now: https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13751
+
+CHANGED  RBI payment systems operational governance Directions, 2026
+     Source link
+       was: https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13806
+       now: https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13806
+
+CHANGED  RBI digital payments customer protection Directions, 2026
+     Source link
+       was: https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13807
+       now: https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13807
+
+CHANGED  RBI payment systems miscellaneous Directions, 2026
+     Source link
+       was: https://rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13808
+       now: https://web.rbi.org.in/scripts/NotificationUser.aspx?Mode=0&Id=13808
+
 2026-12-27
 ==========
 
